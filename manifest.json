@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Homepage Shortcut",
+  "version": "1.0",
+  "description": "Press H to go to homepage",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
